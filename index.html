@@ -101,10 +101,9 @@ src="https://www.facebook.com/tr?id=1020714367742978&ev=PageView&noscript=1"
   .hero h1{font-size:clamp(1.9rem,5.4vw,2.9rem); line-height:1.16; margin:.5rem 0 .9rem;}
   .hero .sub{font-size:1.02rem; max-width:52ch;}
   .book-cover{
-    width:min(230px,58%); margin:1.6rem auto 0; border-radius:16px; overflow:hidden;
-    box-shadow:0 30px 60px -20px rgba(89,39,90,.35), 0 0 0 6px rgba(255,255,255,.7);
+    width:min(230px,58%); margin:1.6rem auto 0;
   }
-  .book-cover img{display:block; width:100%; height:auto;}
+  .book-cover img{display:block; width:100%; height:auto; filter:drop-shadow(0 24px 34px rgba(89,39,90,.3));}
   .book-meta{font-size:.92rem; color:var(--text-muted); margin-top:1rem;}
   .price-line{font-family:"Playfair Display",serif; font-size:1.6rem; color:var(--purple-ink); margin:.6rem 0 0;}
 
@@ -230,11 +229,8 @@ src="https://www.facebook.com/tr?id=1020714367742978&ev=PageView&noscript=1"
     padding:1.2rem; margin-top:1.2rem;
   }
   @media (max-width:520px){.gift{grid-template-columns:1fr;}}
-  .gift-cover{
-    width:100%; aspect-ratio:3/4; border-radius:10px; overflow:hidden;
-    background:var(--lavender);
-  }
-  .gift-cover img{width:100%; height:100%; object-fit:cover; display:block;}
+  .gift-cover{width:100%;}
+  .gift-cover img{width:100%; height:auto; display:block;}
   .gift h3{margin:0 0 .3rem; font-size:1.05rem; color:var(--plum);}
   .gift p{margin:0; color:var(--text-muted); font-size:.92rem;}
 
@@ -253,7 +249,8 @@ src="https://www.facebook.com/tr?id=1020714367742978&ev=PageView&noscript=1"
     padding:clamp(1.6rem,4vw,2.6rem); margin-top:2rem;
     box-shadow:0 24px 50px -28px rgba(89,39,90,.4);
   }
-  .bundle-img{width:100%; border-radius:16px; overflow:hidden; margin-bottom:1.6rem;}
+  .bundle-img{width:100%; margin-bottom:1.6rem;}
+  .bundle-img img{width:100%; height:auto; display:block;}
   .order-box ul{list-style:none; padding:0; margin:0 0 1.4rem; display:grid; gap:.65rem;}
   .order-box li{display:flex; gap:.6rem; align-items:flex-start; color:var(--text); font-size:.98rem;}
   .order-box li svg{width:18px; height:18px; flex:none; margin-top:.2rem; color:var(--gold-ink);}
@@ -449,7 +446,7 @@ src="https://www.facebook.com/tr?id=1020714367742978&ev=PageView&noscript=1"
 
 <section data-section="abu">
   <div class="wrap center reveal">
-    <div class="abu-portrait"><img src="images/abu.webp" alt="Ilustración de la Abu, personaje narrativo de Merezco la Vida de Mis Sueños" loading="lazy"></div>
+    <div class="abu-portrait"><img src="images/abu.jpg" alt="Ilustración de la Abu, personaje narrativo de Merezco la Vida de Mis Sueños" loading="lazy"></div>
     <p class="eyebrow">Conoce a la Abu</p>
     <h2 style="font-size:clamp(1.6rem,4vw,2.2rem); margin:.5rem 0 1.2rem;">Todas merecemos una voz que nos recuerde cuánto valemos</h2>
     <p style="text-align:left; margin-inline:auto;">De esa idea nació la Abu: un personaje inspirado en la ternura, la sabiduría y el amor incondicional que asociamos con nuestras abuelas.</p>
