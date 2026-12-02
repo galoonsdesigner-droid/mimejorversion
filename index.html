@@ -209,13 +209,12 @@ src="https://www.facebook.com/tr?id=1020714367742978&ev=PageView&noscript=1"
 
   /* page carousel */
   .page-carousel{
-    display:flex; gap:1rem; overflow-x:auto; margin-top:2rem; padding-bottom:.6rem;
-    scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch;
+    display:flex; flex-wrap:wrap; justify-content:center; gap:1rem; margin-top:2rem;
   }
   .page-carousel .page-card{
-    flex:0 0 auto; width:62%; max-width:230px; aspect-ratio:3/4; border-radius:14px;
+    flex:0 0 auto; width:calc(50% - .5rem); max-width:230px; aspect-ratio:3/4; border-radius:14px;
     background:linear-gradient(160deg, var(--card-tint), var(--lavender));
-    border:1px solid var(--border-tint); scroll-snap-align:start;
+    border:1px solid var(--border-tint);
     display:flex; align-items:center; justify-content:center; flex-direction:column; gap:.5rem; padding:1rem; text-align:center;
   }
   .page-carousel .page-card svg{width:34px; height:34px; color:var(--purple);}
