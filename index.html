@@ -220,6 +220,13 @@ src="https://www.facebook.com/tr?id=1020714367742978&ev=PageView&noscript=1"
   }
   .page-carousel .page-card svg{width:34px; height:34px; color:var(--purple);}
   .page-carousel .page-card span{font-size:.8rem; color:var(--text-muted);}
+  .page-carousel .page-card.has-img{padding:0; overflow:hidden; background:var(--card); justify-content:flex-end;}
+  .page-carousel .page-card.has-img img{width:100%; height:100%; object-fit:cover; display:block; position:absolute; inset:0;}
+  .page-carousel .page-card.has-img{position:relative;}
+  .page-carousel .page-card.has-img span{
+    position:relative; background:rgba(89,39,90,.72); color:#fff; width:100%;
+    padding:.5rem .6rem; font-size:.76rem;
+  }
   @media (min-width:700px){ .page-carousel .page-card{width:30%;} }
 
   /* gifts */
@@ -433,14 +440,14 @@ src="https://www.facebook.com/tr?id=1020714367742978&ev=PageView&noscript=1"
     <h2 class="center" style="font-size:clamp(1.6rem,4vw,2.2rem); margin:.5rem 0 .6rem;">Mira todo lo que te espera dentro del libro</h2>
     <p class="center" style="margin-inline:auto;">No es solo un libro para leer. Es una experiencia para reflexionar, escribir y conectar contigo misma.</p>
     <div class="page-carousel">
-      <div class="page-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg><span>Página 8 — Índice de contenido</span></div>
-      <div class="page-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg><span>Página 20 — Ejercicio: tus sueños</span></div>
+      <div class="page-card has-img"><img src="images/page-08-indice.webp" alt="Página 8 del libro: Índice de contenido" loading="lazy"><span>Página 8 — Índice de contenido</span></div>
+      <div class="page-card has-img"><img src="images/page-20-ejercicio.webp" alt="Página de ejercicio de reflexión: Responde" loading="lazy"><span>Ejercicio de reflexión — "Responde"</span></div>
       <div class="page-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg><span>Página 25 — Ejercicio de confianza</span></div>
       <div class="page-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg><span>Página 34 — Afirmaciones positivas</span></div>
       <div class="page-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg><span>Página 35 — Ejercicios prácticos</span></div>
       <div class="page-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg><span>Página 39 — Tu día ideal</span></div>
     </div>
-    <p class="fg-muted center" style="margin-top:1.2rem; font-size:.85rem;">Capturas reales del interior del libro — pendientes de recibir para reemplazar estos espacios.</p>
+    <p class="fg-muted center" style="margin-top:1.2rem; font-size:.85rem;">Aún faltan 4 capturas reales del interior del libro para completar la galería.</p>
   </div>
 </section>
 
