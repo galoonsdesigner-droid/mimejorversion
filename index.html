@@ -191,14 +191,10 @@ src="https://www.facebook.com/tr?id=1020714367742978&ev=PageView&noscript=1"
   .feature-list svg{width:18px; height:18px; flex:none; margin-top:.15rem; color:var(--gold-ink);}
 
   .book-mockup{
-    width:100%; aspect-ratio:4/3; border-radius:18px; margin-top:1.8rem;
-    background:linear-gradient(160deg, var(--card-tint), var(--lavender));
-    border:1px solid var(--border-tint);
-    display:flex; align-items:center; justify-content:center; flex-direction:column; gap:.6rem;
-    text-align:center; padding:1.5rem;
+    width:100%; max-width:420px; margin:1.8rem auto 0; border-radius:18px; overflow:hidden;
+    box-shadow:0 24px 44px -24px rgba(89,39,90,.4);
   }
-  .book-mockup svg{width:64px; height:64px; color:var(--purple);}
-  .book-mockup span{font-size:.85rem; color:var(--text-muted); max-width:30ch;}
+  .book-mockup img{width:100%; height:auto; display:block;}
 
   /* page carousel */
   .page-carousel{
@@ -373,9 +369,8 @@ src="https://www.facebook.com/tr?id=1020714367742978&ev=PageView&noscript=1"
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg>Herramientas de gratitud</li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg>Prácticas de crecimiento personal</li>
     </ul>
-    <div class="book-mockup" role="img" aria-label="Espacio reservado para un mockup del libro abierto mostrando páginas interiores">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5c3 0 6 1 9 3V20c-3-2-6-3-9-3V5Z"/><path d="M21 5c-3 0-6 1-9 3V20c3-2 6-3 9-3V5Z"/></svg>
-      <span>Imagen pendiente: mockup del libro abierto con páginas interiores reales</span>
+    <div class="book-mockup">
+      <img src="images/book-open-mockup.jpg" alt="Libro Merezco la Vida de Mis Sueños abierto en el ejercicio de reflexión, mientras alguien escribe sus respuestas" loading="lazy">
     </div>
     <div class="btn-wrap"><a class="btn" href="https://pay.hotmart.com/O108676659Y">QUIERO COMENZAR MI TRANSFORMACIÓN</a></div>
   </div>
